@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>register Form</title>
+    <link rel="stylesheet" href="RegisterForm.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1 class="myh1">Register Form</h1>
+        <form>
+            <div>
+                <label for="name">Name :</label><br>
+                <input type="text" placeholder="Enter your name" class="input-box" id="name"><br><br>
+            </div>
+
+            <div>
+                <label for="mail">Email :</label><br>
+                <input type="email" placeholder="Enter your email" class="input-box" id="mail"><br><br>
+            </div>
+
+            <div>
+                <label>Gender :</label><br>
+                <input type="radio" name="Gender"> Male
+                <input type="radio" name="Gender"> Female <br><br>
+            </div>
+
+            <div>
+                <label>Date Of Birth :</label><br>
+                <input type="date" class="input-box"><br><br>
+            </div>
+
+            <div>
+                <label>Job Role :</label><br>
+                <select class="Role" class="input-box">
+                    <option>Full Stack Developer</option>
+                    <option>Python Developer</option>
+                    <option>Java Developer</option>
+                    <option>Software Engineer</option>
+                </select><br><br>
+            </div>
+
+            <div>
+                <label>Upload Your Resume :</label>
+                <input type="file"><br><br>
+            </div>
+
+            <div>
+                <label>Password :</label><br>
+                <input type="password" placeholder="Enter your Password" class="input-box"><br><br>
+            </div>
+
+            <div>
+                <input type="checkbox">
+                <label>The Above Information are True.</label><br><br>
+            </div>
+
+            <center><button class="button">Submit</button></center>
+        </form>
+
+    </div>
+</body>
+
+</html>

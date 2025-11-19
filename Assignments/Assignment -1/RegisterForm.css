@@ -1,0 +1,35 @@
+body{
+    display: flex;
+    justify-content: center;
+    background-color: rgb(192, 255, 255);
+}
+.container{
+    border: groove 2px color(srgb red green blue);
+    padding: 20px;
+    background-color: rgb(166, 205, 234);
+    margin: 20px;
+    border-radius: 4%;
+    
+}
+.myh1{
+    text-align: center;
+}
+
+.button{
+    border-color: black;
+    justify-content: center;
+    width: 80px;
+    height: 30px;
+    color: white;
+    background-color: rgb(100, 99, 99);
+    cursor: pointer;
+}
+.button:hover{
+    background-color: rgb(43, 43, 43);
+}
+.input-box{
+     padding: 5px;
+    border-style:solid;
+    width: 220px;
+    margin: 5px;
+}

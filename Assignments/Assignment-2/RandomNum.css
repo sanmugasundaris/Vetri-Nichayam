@@ -1,0 +1,24 @@
+body{
+    background-color: rgb(250, 159, 252);
+}
+.container{
+    background-color: rgb(187, 125, 244);
+    height: 200px;
+    margin: 50px;
+    padding: 30px;
+    width: 500px;
+    border-radius: 20px;
+    border-style:solid;
+    border-color: blueviolet;
+}
+.Btns{
+    background-color: rgb(116, 116, 116);
+    cursor: pointer;
+    color: white;
+    border-radius: 5px;
+    height: 30px;
+    width: 80px;
+}
+.Btns:hover{
+    background-color: black;
+}
